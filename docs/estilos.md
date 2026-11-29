@@ -118,7 +118,7 @@ O GAMMA GAMMA reorganizado, com gráficos de 24 h, alertas em destaque e um LOG.
 - **Discos** com uso, percentual e livre; o canto direito do grupo traz o **total de todos os HDs** (discos e baias montadas, cada dispositivo uma vez, inclusive VeraCrypt e LUKS) num hexágono cujo contorno se enche com o uso, com o percentual e o total usado no centro.
 - **TERRAMASTER** com uso nas baias montadas: `1 6.24/11.99TB (52%)`. A cor do percentual segue os limites dos discos, só como informação (não entra na saúde).
 - **Refrigeração numa linha:** BOMBA, RAD, SQUAMA (INF e LAT estão em série; mostra a entrada que tem leitura) e TRA, com a PLACA no título.
-- **REDE** com PING de uma casa decimal e `INTERNET ON` ou `OFF` no título; ao lado do WIFI, o IP público do roteador e a hora da última mudança (`WAN 177.0.239.244 13/11 19:29`).
+- **REDE** com PING de uma casa decimal e `INTERNET ON` ou `OFF` no título; ao lado do WIFI, o IP público do roteador e a hora da última mudança (`WAN 203.0.113.10 13/11 19:29`).
 - **LOG** no rodapé: os últimos alertas âmbar e vermelhos, com hora, item e leitura (a volta ao verde não entra); relógio, data, tempo ligado e clima à direita.
 - Selo `DELTA` com a versão.
 

@@ -118,7 +118,7 @@ cd ~/turing-smart-screen-linux && .venv/bin/python3 tools/mgp_baias.py
 
 Sem nenhum enlace (nem Ethernet nem Wi-Fi) é sempre crítico. A internet é avaliada à parte, pelo ping: `INTERNET OK`, `INSTÁVEL`, `SEM INTERNET` ou `SEM REDE` (no GAMMA DELTA, `INTERNET ON` ou `INTERNET OFF`). O ping aparece com uma casa decimal.
 
-O **IP público** é perguntado a cada 5 minutos ao DNS da OpenDNS (`myip.opendns.com` em 208.67.222.222, reserva 208.67.220.220), que responde com o IP de origem da consulta: o mesmo da porta WAN do roteador quando a operadora não usa NAT duplo. Não precisa da senha do roteador. A hora da última mudança fica em `~/.local/state/matrixgreenpro/ip_publico.json` e sobrevive a reinícios; até a primeira mudança vista, ela é a hora em que o tema viu o IP pela primeira vez. É só informação, sem cor de alerta; sem resposta do DNS aparece `N/D`. O GAMMA DELTA mostra `WAN 177.0.239.244 13/11 19:29` ao lado do WIFI, no lugar das taxas do Wi-Fi.
+O **IP público** é perguntado a cada 5 minutos ao DNS da OpenDNS (`myip.opendns.com` em 208.67.222.222, reserva 208.67.220.220), que responde com o IP de origem da consulta: o mesmo da porta WAN do roteador quando a operadora não usa NAT duplo. Não precisa da senha do roteador. A hora da última mudança fica em `~/.local/state/matrixgreenpro/ip_publico.json` e sobrevive a reinícios; até a primeira mudança vista, ela é a hora em que o tema viu o IP pela primeira vez. É só informação, sem cor de alerta; sem resposta do DNS aparece `N/D`. O GAMMA DELTA mostra `WAN 203.0.113.10 13/11 19:29` ao lado do WIFI, no lugar das taxas do Wi-Fi.
 
 ## Energia e FPS
 
